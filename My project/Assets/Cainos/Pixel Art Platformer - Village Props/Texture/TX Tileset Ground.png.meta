@@ -1,5 +1,12 @@
 fileFormatVersion: 2
 guid: 157cbc340d2b7e64ab85168e80e95550
+AssetOrigin:
+  serializedVersion: 1
+  productId: 166114
+  packageName: Pixel Art Platformer - Village Props
+  packageVersion: 2.3.2
+  assetPath: Assets/Cainos/Pixel Art Platformer - Village Props/Texture/TX Tileset Ground.png
+  uploadId: 1000110
 TextureImporter:
   internalIDToNameTable:
   - first:
@@ -585,7 +592,7 @@ TextureImporter:
       213: 3819963029724104715
     second: TX Tileset Ground_156
   externalObjects: {}
-  serializedVersion: 12
+  serializedVersion: 13
   mipmaps:
     mipMapMode: 0
     enableMipMap: 0
@@ -602,11 +609,12 @@ TextureImporter:
     externalNormalMap: 0
     heightScale: 0.25
     normalMapFilter: 0
+    flipGreenChannel: 0
   isReadable: 0
   streamingMipmaps: 0
   streamingMipmapsPriority: 0
   vTOnly: 0
-  ignoreMasterTextureLimit: 0
+  ignoreMipmapLimit: 0
   grayScaleToAlpha: 0
   generateCubemap: 6
   cubemapConvolution: 0
@@ -626,15 +634,17 @@ TextureImporter:
   compressionQuality: 50
   spriteMode: 2
   spriteExtrude: 1
-  spriteMeshType: 0
+  spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 32
+  spritePixelsToUnits: 30
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
   alphaIsTransparency: 1
+  spriteTessellationMethod: 0
   spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
   textureType: 8
   textureShape: 1
   singleChannelComponent: 0
@@ -645,9 +655,10 @@ TextureImporter:
   textureFormatSet: 0
   ignorePngGamma: 0
   applyGammaDecoding: 1
+  swizzle: 50462976
   cookieLightType: 1
   platformSettings:
-  - serializedVersion: 3
+  - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
     maxTextureSize: 2048
     resizeAlgorithm: 0
@@ -657,9 +668,10 @@ TextureImporter:
     crunchedCompression: 0
     allowsAlphaSplitting: 0
     overridden: 0
+    ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
-  - serializedVersion: 3
+  - serializedVersion: 4
     buildTarget: Standalone
     maxTextureSize: 2048
     resizeAlgorithm: 0
@@ -669,9 +681,10 @@ TextureImporter:
     crunchedCompression: 0
     allowsAlphaSplitting: 0
     overridden: 1
+    ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
-  - serializedVersion: 3
+  - serializedVersion: 4
     buildTarget: Android
     maxTextureSize: 2048
     resizeAlgorithm: 0
@@ -681,9 +694,10 @@ TextureImporter:
     crunchedCompression: 0
     allowsAlphaSplitting: 0
     overridden: 0
+    ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
-  - serializedVersion: 3
+  - serializedVersion: 4
     buildTarget: WebGL
     maxTextureSize: 2048
     resizeAlgorithm: 0
@@ -693,9 +707,10 @@ TextureImporter:
     crunchedCompression: 0
     allowsAlphaSplitting: 0
     overridden: 0
+    ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
-  - serializedVersion: 3
+  - serializedVersion: 4
     buildTarget: Server
     maxTextureSize: 2048
     resizeAlgorithm: 0
@@ -705,6 +720,7 @@ TextureImporter:
     crunchedCompression: 0
     allowsAlphaSplitting: 0
     overridden: 0
+    ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
@@ -721,6 +737,7 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape:
       - - {x: -12, y: 16}
@@ -747,6 +764,7 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -768,6 +786,7 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape:
       - - {x: -16, y: 16}
@@ -787,13 +806,14 @@ TextureImporter:
       name: TX Tileset Ground_3
       rect:
         serializedVersion: 2
-        x: 0
-        y: 448
+        x: 128
+        y: 480
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -808,13 +828,14 @@ TextureImporter:
       name: TX Tileset Ground_4
       rect:
         serializedVersion: 2
-        x: 32
-        y: 448
+        x: 160
+        y: 480
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -829,13 +850,14 @@ TextureImporter:
       name: TX Tileset Ground_5
       rect:
         serializedVersion: 2
-        x: 64
-        y: 448
+        x: 224
+        y: 480
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -850,13 +872,14 @@ TextureImporter:
       name: TX Tileset Ground_6
       rect:
         serializedVersion: 2
-        x: 0
-        y: 416
+        x: 288
+        y: 480
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -871,13 +894,14 @@ TextureImporter:
       name: TX Tileset Ground_7
       rect:
         serializedVersion: 2
-        x: 32
-        y: 416
+        x: 320
+        y: 480
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -892,13 +916,14 @@ TextureImporter:
       name: TX Tileset Ground_8
       rect:
         serializedVersion: 2
-        x: 64
-        y: 416
+        x: 384
+        y: 480
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -913,13 +938,14 @@ TextureImporter:
       name: TX Tileset Ground_9
       rect:
         serializedVersion: 2
-        x: 192
-        y: 384
+        x: 416
+        y: 480
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -934,13 +960,14 @@ TextureImporter:
       name: TX Tileset Ground_10
       rect:
         serializedVersion: 2
-        x: 224
-        y: 384
+        x: 0
+        y: 448
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -955,13 +982,14 @@ TextureImporter:
       name: TX Tileset Ground_11
       rect:
         serializedVersion: 2
-        x: 256
-        y: 384
+        x: 32
+        y: 448
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -976,13 +1004,14 @@ TextureImporter:
       name: TX Tileset Ground_12
       rect:
         serializedVersion: 2
-        x: 288
-        y: 384
+        x: 64
+        y: 448
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -997,13 +1026,14 @@ TextureImporter:
       name: TX Tileset Ground_13
       rect:
         serializedVersion: 2
-        x: 320
-        y: 384
+        x: 128
+        y: 448
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -1018,13 +1048,14 @@ TextureImporter:
       name: TX Tileset Ground_14
       rect:
         serializedVersion: 2
-        x: 352
-        y: 384
+        x: 160
+        y: 448
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -1039,13 +1070,14 @@ TextureImporter:
       name: TX Tileset Ground_15
       rect:
         serializedVersion: 2
-        x: 384
-        y: 384
+        x: 224
+        y: 448
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -1060,13 +1092,14 @@ TextureImporter:
       name: TX Tileset Ground_16
       rect:
         serializedVersion: 2
-        x: 416
-        y: 384
+        x: 384
+        y: 448
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -1081,13 +1114,14 @@ TextureImporter:
       name: TX Tileset Ground_17
       rect:
         serializedVersion: 2
-        x: 448
-        y: 384
+        x: 416
+        y: 448
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -1102,13 +1136,14 @@ TextureImporter:
       name: TX Tileset Ground_18
       rect:
         serializedVersion: 2
-        x: 480
-        y: 384
+        x: 0
+        y: 416
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -1123,13 +1158,14 @@ TextureImporter:
       name: TX Tileset Ground_19
       rect:
         serializedVersion: 2
-        x: 0
-        y: 352
+        x: 32
+        y: 416
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -1144,13 +1180,14 @@ TextureImporter:
       name: TX Tileset Ground_20
       rect:
         serializedVersion: 2
-        x: 32
-        y: 352
+        x: 64
+        y: 416
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -1165,13 +1202,14 @@ TextureImporter:
       name: TX Tileset Ground_21
       rect:
         serializedVersion: 2
-        x: 64
-        y: 352
+        x: 128
+        y: 384
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -1186,13 +1224,14 @@ TextureImporter:
       name: TX Tileset Ground_22
       rect:
         serializedVersion: 2
-        x: 256
-        y: 352
+        x: 192
+        y: 384
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -1207,13 +1246,14 @@ TextureImporter:
       name: TX Tileset Ground_23
       rect:
         serializedVersion: 2
-        x: 320
-        y: 352
+        x: 224
+        y: 384
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -1228,13 +1268,14 @@ TextureImporter:
       name: TX Tileset Ground_24
       rect:
         serializedVersion: 2
-        x: 352
-        y: 352
+        x: 256
+        y: 384
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -1249,13 +1290,14 @@ TextureImporter:
       name: TX Tileset Ground_25
       rect:
         serializedVersion: 2
-        x: 384
-        y: 352
+        x: 288
+        y: 384
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -1270,13 +1312,14 @@ TextureImporter:
       name: TX Tileset Ground_26
       rect:
         serializedVersion: 2
-        x: 416
-        y: 352
+        x: 320
+        y: 384
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -1291,13 +1334,14 @@ TextureImporter:
       name: TX Tileset Ground_27
       rect:
         serializedVersion: 2
-        x: 480
-        y: 352
+        x: 352
+        y: 384
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -1312,13 +1356,14 @@ TextureImporter:
       name: TX Tileset Ground_28
       rect:
         serializedVersion: 2
-        x: 0
-        y: 320
+        x: 384
+        y: 384
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -1333,13 +1378,14 @@ TextureImporter:
       name: TX Tileset Ground_29
       rect:
         serializedVersion: 2
-        x: 64
-        y: 320
+        x: 416
+        y: 384
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -1354,13 +1400,14 @@ TextureImporter:
       name: TX Tileset Ground_30
       rect:
         serializedVersion: 2
-        x: 128
-        y: 320
+        x: 448
+        y: 384
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -1375,13 +1422,14 @@ TextureImporter:
       name: TX Tileset Ground_31
       rect:
         serializedVersion: 2
-        x: 192
-        y: 320
+        x: 480
+        y: 384
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -1396,13 +1444,14 @@ TextureImporter:
       name: TX Tileset Ground_32
       rect:
         serializedVersion: 2
-        x: 224
-        y: 320
+        x: 0
+        y: 352
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -1417,13 +1466,14 @@ TextureImporter:
       name: TX Tileset Ground_33
       rect:
         serializedVersion: 2
-        x: 256
-        y: 320
+        x: 32
+        y: 352
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -1438,13 +1488,14 @@ TextureImporter:
       name: TX Tileset Ground_34
       rect:
         serializedVersion: 2
-        x: 288
-        y: 320
+        x: 64
+        y: 352
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -1459,13 +1510,14 @@ TextureImporter:
       name: TX Tileset Ground_35
       rect:
         serializedVersion: 2
-        x: 320
-        y: 320
+        x: 256
+        y: 352
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -1480,13 +1532,14 @@ TextureImporter:
       name: TX Tileset Ground_36
       rect:
         serializedVersion: 2
-        x: 352
-        y: 320
+        x: 320
+        y: 352
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -1501,13 +1554,14 @@ TextureImporter:
       name: TX Tileset Ground_37
       rect:
         serializedVersion: 2
-        x: 384
-        y: 320
+        x: 352
+        y: 352
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -1522,13 +1576,14 @@ TextureImporter:
       name: TX Tileset Ground_38
       rect:
         serializedVersion: 2
-        x: 416
-        y: 320
+        x: 384
+        y: 352
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -1543,13 +1598,14 @@ TextureImporter:
       name: TX Tileset Ground_39
       rect:
         serializedVersion: 2
-        x: 448
-        y: 320
+        x: 416
+        y: 352
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -1565,12 +1621,13 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 480
-        y: 320
+        y: 352
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -1586,12 +1643,13 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 288
+        y: 320
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -1606,13 +1664,14 @@ TextureImporter:
       name: TX Tileset Ground_42
       rect:
         serializedVersion: 2
-        x: 32
-        y: 288
+        x: 64
+        y: 320
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -1627,13 +1686,14 @@ TextureImporter:
       name: TX Tileset Ground_43
       rect:
         serializedVersion: 2
-        x: 64
-        y: 288
+        x: 128
+        y: 320
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -1648,13 +1708,14 @@ TextureImporter:
       name: TX Tileset Ground_44
       rect:
         serializedVersion: 2
-        x: 128
-        y: 288
+        x: 192
+        y: 320
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -1669,13 +1730,14 @@ TextureImporter:
       name: TX Tileset Ground_45
       rect:
         serializedVersion: 2
-        x: 192
-        y: 288
+        x: 224
+        y: 320
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -1690,13 +1752,14 @@ TextureImporter:
       name: TX Tileset Ground_46
       rect:
         serializedVersion: 2
-        x: 224
-        y: 288
+        x: 256
+        y: 320
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -1711,13 +1774,14 @@ TextureImporter:
       name: TX Tileset Ground_47
       rect:
         serializedVersion: 2
-        x: 256
-        y: 288
+        x: 288
+        y: 320
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -1733,12 +1797,13 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 320
-        y: 288
+        y: 320
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -1754,12 +1819,13 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 352
-        y: 288
+        y: 320
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -1775,12 +1841,13 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 384
-        y: 288
+        y: 320
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -1796,12 +1863,13 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 416
-        y: 288
+        y: 320
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -1817,12 +1885,13 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 448
-        y: 288
+        y: 320
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -1838,12 +1907,13 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 480
-        y: 288
+        y: 320
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -1858,13 +1928,14 @@ TextureImporter:
       name: TX Tileset Ground_54
       rect:
         serializedVersion: 2
-        x: 128
-        y: 256
+        x: 0
+        y: 288
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -1879,13 +1950,14 @@ TextureImporter:
       name: TX Tileset Ground_55
       rect:
         serializedVersion: 2
-        x: 160
-        y: 256
+        x: 32
+        y: 288
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -1900,13 +1972,14 @@ TextureImporter:
       name: TX Tileset Ground_56
       rect:
         serializedVersion: 2
-        x: 192
-        y: 256
+        x: 64
+        y: 288
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -1921,13 +1994,14 @@ TextureImporter:
       name: TX Tileset Ground_57
       rect:
         serializedVersion: 2
-        x: 224
-        y: 256
+        x: 128
+        y: 288
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -1942,13 +2016,14 @@ TextureImporter:
       name: TX Tileset Ground_58
       rect:
         serializedVersion: 2
-        x: 256
-        y: 256
+        x: 192
+        y: 288
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -1963,13 +2038,14 @@ TextureImporter:
       name: TX Tileset Ground_59
       rect:
         serializedVersion: 2
-        x: 288
-        y: 256
+        x: 224
+        y: 288
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -1984,13 +2060,14 @@ TextureImporter:
       name: TX Tileset Ground_60
       rect:
         serializedVersion: 2
-        x: 320
-        y: 256
+        x: 256
+        y: 288
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -2005,13 +2082,14 @@ TextureImporter:
       name: TX Tileset Ground_61
       rect:
         serializedVersion: 2
-        x: 352
-        y: 256
+        x: 320
+        y: 288
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -2026,18 +2104,19 @@ TextureImporter:
       name: TX Tileset Ground_62
       rect:
         serializedVersion: 2
-        x: 384
-        y: 256
+        x: 352
+        y: 288
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: a536989ff6e5d27e0800000000000000
+      spriteID: 8bb6b673d26f98640b79787b343725d8
       internalID: -1788669641975307430
       vertices: []
       indices: 
@@ -2047,18 +2126,19 @@ TextureImporter:
       name: TX Tileset Ground_63
       rect:
         serializedVersion: 2
-        x: 416
-        y: 256
+        x: 384
+        y: 288
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 8e669105ef93f6b80800000000000000
+      spriteID: 4869135943d614c44b67b202685051f6
       internalID: -8399431015594367256
       vertices: []
       indices: 
@@ -2068,18 +2148,19 @@ TextureImporter:
       name: TX Tileset Ground_64
       rect:
         serializedVersion: 2
-        x: 448
-        y: 256
+        x: 416
+        y: 288
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: f54df032b294583d0800000000000000
+      spriteID: 973be5ef045c3f74aa109dc9dcb2412a
       internalID: -3205075110183578529
       vertices: []
       indices: 
@@ -2089,18 +2170,19 @@ TextureImporter:
       name: TX Tileset Ground_65
       rect:
         serializedVersion: 2
-        x: 480
-        y: 256
+        x: 448
+        y: 288
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 1b2f65cf2e0e27580800000000000000
+      spriteID: 2e06d1823fc3b02449987b16a8d6fddd
       internalID: -8830748653819333967
       vertices: []
       indices: 
@@ -2110,18 +2192,19 @@ TextureImporter:
       name: TX Tileset Ground_66
       rect:
         serializedVersion: 2
-        x: 0
-        y: 224
+        x: 480
+        y: 288
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: e245851c038748c40800000000000000
+      spriteID: 38430202356aaac4ea3b0b18b9162f99
       internalID: 5513663994605884462
       vertices: []
       indices: 
@@ -2131,18 +2214,19 @@ TextureImporter:
       name: TX Tileset Ground_67
       rect:
         serializedVersion: 2
-        x: 64
-        y: 224
+        x: 128
+        y: 256
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: a279f87ee19b7e320800000000000000
+      spriteID: 3ded8296b14679c4db6b369f45016216
       internalID: 2587240053332743978
       vertices: []
       indices: 
@@ -2152,18 +2236,19 @@ TextureImporter:
       name: TX Tileset Ground_68
       rect:
         serializedVersion: 2
-        x: 128
-        y: 224
+        x: 160
+        y: 256
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: a66aecac1b00b7a20800000000000000
+      spriteID: 1cd2fda7a8f38a4499f67f1a51225825
       internalID: 3061041135340136042
       vertices: []
       indices: 
@@ -2174,17 +2259,18 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 192
-        y: 224
+        y: 256
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 63d22d6f320783aa0800000000000000
+      spriteID: 3f6084a6183df164684c8d6e872a87b7
       internalID: -6181067188798870218
       vertices: []
       indices: 
@@ -2194,18 +2280,19 @@ TextureImporter:
       name: TX Tileset Ground_70
       rect:
         serializedVersion: 2
-        x: 256
-        y: 224
+        x: 224
+        y: 256
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 7246c68b68a671c50800000000000000
+      spriteID: 29757bf0d2321f946aeb960516e0eee7
       internalID: 6635889702805988391
       vertices: []
       indices: 
@@ -2215,18 +2302,19 @@ TextureImporter:
       name: TX Tileset Ground_71
       rect:
         serializedVersion: 2
-        x: 288
-        y: 224
+        x: 256
+        y: 256
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 02d82bfcc6ca02970800000000000000
+      spriteID: 9174b165c4f8cf5448c736a9e185726c
       internalID: 8728165661185051936
       vertices: []
       indices: 
@@ -2236,18 +2324,19 @@ TextureImporter:
       name: TX Tileset Ground_72
       rect:
         serializedVersion: 2
-        x: 320
-        y: 224
+        x: 288
+        y: 256
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: c4101ad7261617b50800000000000000
+      spriteID: a456e04e3e42b27408242dcc0b7846fc
       internalID: 6589154805462139212
       vertices: []
       indices: 
@@ -2257,18 +2346,19 @@ TextureImporter:
       name: TX Tileset Ground_73
       rect:
         serializedVersion: 2
-        x: 352
-        y: 224
+        x: 320
+        y: 256
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: e3d249c4381126420800000000000000
+      spriteID: a34190ec0a61f4648bd52a8a7f0fe326
       internalID: 2621677188706217278
       vertices: []
       indices: 
@@ -2278,18 +2368,19 @@ TextureImporter:
       name: TX Tileset Ground_74
       rect:
         serializedVersion: 2
-        x: 384
-        y: 224
+        x: 352
+        y: 256
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 9202ed65d0b9846e0800000000000000
+      spriteID: 9c358be6a5ed69549aea148611a3f637
       internalID: -1853060765068681175
       vertices: []
       indices: 
@@ -2299,18 +2390,19 @@ TextureImporter:
       name: TX Tileset Ground_75
       rect:
         serializedVersion: 2
-        x: 416
-        y: 224
+        x: 384
+        y: 256
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 921d4985edfc7fed0800000000000000
+      spriteID: 9196e48649e29024aaa65adf7fb27788
       internalID: -2380205324166180567
       vertices: []
       indices: 
@@ -2320,18 +2412,19 @@ TextureImporter:
       name: TX Tileset Ground_76
       rect:
         serializedVersion: 2
-        x: 480
-        y: 224
+        x: 416
+        y: 256
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 6fda86aa7d31eadb0800000000000000
+      spriteID: cbd136acf4badd743a8cf6cb7e50e140
       internalID: -4778860337595634186
       vertices: []
       indices: 
@@ -2341,18 +2434,19 @@ TextureImporter:
       name: TX Tileset Ground_77
       rect:
         serializedVersion: 2
-        x: 0
-        y: 192
+        x: 448
+        y: 256
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: ef8cea55b547ad020800000000000000
+      spriteID: a6be8762dfffc80468274135e6eda343
       internalID: 2367332489764980990
       vertices: []
       indices: 
@@ -2362,18 +2456,19 @@ TextureImporter:
       name: TX Tileset Ground_78
       rect:
         serializedVersion: 2
-        x: 128
-        y: 192
+        x: 480
+        y: 256
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 6a290f711c9a50470800000000000000
+      spriteID: 27ab4d3f29ff5724da7573862499c47b
       internalID: 8360274930078618278
       vertices: []
       indices: 
@@ -2383,18 +2478,19 @@ TextureImporter:
       name: TX Tileset Ground_79
       rect:
         serializedVersion: 2
-        x: 160
-        y: 192
+        x: 0
+        y: 224
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: c230a66d21f8654a0800000000000000
+      spriteID: 6900d57f901d7de409652068e509f10d
       internalID: -6604934492422798548
       vertices: []
       indices: 
@@ -2404,18 +2500,19 @@ TextureImporter:
       name: TX Tileset Ground_80
       rect:
         serializedVersion: 2
-        x: 192
-        y: 192
+        x: 64
+        y: 224
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: cb52b89ac6735ec80800000000000000
+      spriteID: 7589ad0edeb0cb5418319921ded555f3
       internalID: -8294162198892436036
       vertices: []
       indices: 
@@ -2425,18 +2522,19 @@ TextureImporter:
       name: TX Tileset Ground_81
       rect:
         serializedVersion: 2
-        x: 224
-        y: 192
+        x: 128
+        y: 224
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 663e4822e3da26780800000000000000
+      spriteID: acf1472cf97b16244a368dfd5a45ac0a
       internalID: -8691193848492924058
       vertices: []
       indices: 
@@ -2446,18 +2544,19 @@ TextureImporter:
       name: TX Tileset Ground_82
       rect:
         serializedVersion: 2
-        x: 256
-        y: 192
+        x: 192
+        y: 224
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 3b9c0fb678100f010800000000000000
+      spriteID: 106d9337f507b7749a2f2a6fce38941b
       internalID: 1220477180160559539
       vertices: []
       indices: 
@@ -2467,18 +2566,19 @@ TextureImporter:
       name: TX Tileset Ground_83
       rect:
         serializedVersion: 2
-        x: 288
-        y: 192
+        x: 256
+        y: 224
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 82e25819e81755ff0800000000000000
+      spriteID: 3061012346a03c640ab7bd502d100673
       internalID: -48007363876803032
       vertices: []
       indices: 
@@ -2488,18 +2588,19 @@ TextureImporter:
       name: TX Tileset Ground_84
       rect:
         serializedVersion: 2
-        x: 320
-        y: 192
+        x: 288
+        y: 224
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 9d08319c463619cb0800000000000000
+      spriteID: b791ba06c99d5bf4c9644f301b1ac1ee
       internalID: -4858993238434676519
       vertices: []
       indices: 
@@ -2509,18 +2610,19 @@ TextureImporter:
       name: TX Tileset Ground_85
       rect:
         serializedVersion: 2
-        x: 352
-        y: 192
+        x: 320
+        y: 224
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: d74ebb3ef2a32a840800000000000000
+      spriteID: 5e8f11df9ed22ef4d82a664203f45749
       internalID: 5233809694316553341
       vertices: []
       indices: 
@@ -2530,18 +2632,19 @@ TextureImporter:
       name: TX Tileset Ground_86
       rect:
         serializedVersion: 2
-        x: 384
-        y: 192
+        x: 352
+        y: 224
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 2f0ad6d03213cfe20800000000000000
+      spriteID: 884ce10b4c48e8449863500c20645716
       internalID: 3385635046494675186
       vertices: []
       indices: 
@@ -2551,18 +2654,19 @@ TextureImporter:
       name: TX Tileset Ground_87
       rect:
         serializedVersion: 2
-        x: 416
-        y: 192
+        x: 384
+        y: 224
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 0dad2a024fb7e6f70800000000000000
+      spriteID: 587cdd03793d4864885f319ce1d28d23
       internalID: 9182412978704800464
       vertices: []
       indices: 
@@ -2572,18 +2676,19 @@ TextureImporter:
       name: TX Tileset Ground_88
       rect:
         serializedVersion: 2
-        x: 448
-        y: 192
+        x: 416
+        y: 224
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: f01c9095b442eeeb0800000000000000
+      spriteID: 24b47696a78201342a1ebaa43dc15d18
       internalID: -4688770256011149041
       vertices: []
       indices: 
@@ -2594,17 +2699,18 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 480
-        y: 192
+        y: 224
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 137c12e171c6f3b50800000000000000
+      spriteID: a41c96c3bd08ddd41945bd7e68d1e386
       internalID: 6575092827529791281
       vertices: []
       indices: 
@@ -2615,17 +2721,18 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 160
+        y: 192
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 02bf61641e01559e0800000000000000
+      spriteID: 0cf584bc24bfa6845aa9abedf46decd5
       internalID: -1633380730122339552
       vertices: []
       indices: 
@@ -2636,17 +2743,18 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 128
-        y: 160
+        y: 192
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: aa828f1c0644f88a0800000000000000
+      spriteID: 3930aac786db07b40812713b14dfe8b1
       internalID: -6300742171306219350
       vertices: []
       indices: 
@@ -2657,17 +2765,18 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 160
-        y: 160
+        y: 192
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: b894f85242386e750800000000000000
+      spriteID: a32bf13e98d560c4b8618d13ec074e41
       internalID: 6333894117215390091
       vertices: []
       indices: 
@@ -2678,17 +2787,18 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 192
-        y: 160
+        y: 192
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 4b3527920dec2bdf0800000000000000
+      spriteID: 450d673c333d36348bd83bf2e29c41dd
       internalID: -165842842815409228
       vertices: []
       indices: 
@@ -2699,17 +2809,18 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 224
-        y: 160
+        y: 192
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: edc97195539540d70800000000000000
+      spriteID: 46a81f92536313b48a60dcda2a2d903a
       internalID: 9008423240310693086
       vertices: []
       indices: 
@@ -2720,17 +2831,18 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 256
-        y: 160
+        y: 192
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 7fed488d73632fb10800000000000000
+      spriteID: c42af956b9ae31747bae3339556a844c
       internalID: 2013731596871720695
       vertices: []
       indices: 
@@ -2740,18 +2852,19 @@ TextureImporter:
       name: TX Tileset Ground_96
       rect:
         serializedVersion: 2
-        x: 352
-        y: 160
+        x: 288
+        y: 192
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 6911ad29ce63e3420800000000000000
+      spriteID: e5fc7d953481e6b489755f6b22d352cf
       internalID: 2611585223625413014
       vertices: []
       indices: 
@@ -2761,18 +2874,19 @@ TextureImporter:
       name: TX Tileset Ground_97
       rect:
         serializedVersion: 2
-        x: 416
-        y: 160
+        x: 320
+        y: 192
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 93558541fc22f2120800000000000000
+      spriteID: 6257843292af3084ab8f91101492f9e7
       internalID: 2391168199951930681
       vertices: []
       indices: 
@@ -2782,18 +2896,19 @@ TextureImporter:
       name: TX Tileset Ground_98
       rect:
         serializedVersion: 2
-        x: 480
-        y: 160
+        x: 352
+        y: 192
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: c4ccaed042ab3fa50800000000000000
+      spriteID: c772e72f369029842926c4d28d7a43f0
       internalID: 6553786546769284172
       vertices: []
       indices: 
@@ -2803,18 +2918,19 @@ TextureImporter:
       name: TX Tileset Ground_99
       rect:
         serializedVersion: 2
-        x: 128
-        y: 128
+        x: 384
+        y: 192
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: b5a90b897bd367d60800000000000000
+      spriteID: d15de63314f91b34d8245a803f150ce5
       internalID: 7887559656136022619
       vertices: []
       indices: 
@@ -2824,18 +2940,19 @@ TextureImporter:
       name: TX Tileset Ground_100
       rect:
         serializedVersion: 2
-        x: 160
-        y: 128
+        x: 416
+        y: 192
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 278474b5e8fcd40d0800000000000000
+      spriteID: 87e0df2f484c94443add83a4595c2cad
       internalID: -3436862730290116494
       vertices: []
       indices: 
@@ -2845,18 +2962,19 @@ TextureImporter:
       name: TX Tileset Ground_101
       rect:
         serializedVersion: 2
-        x: 192
-        y: 128
+        x: 448
+        y: 192
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 01df095ed5ae477c0800000000000000
+      spriteID: e214fbb8a8a258740bfd190602fe3cf0
       internalID: -4074374073859113712
       vertices: []
       indices: 
@@ -2866,18 +2984,19 @@ TextureImporter:
       name: TX Tileset Ground_102
       rect:
         serializedVersion: 2
-        x: 224
-        y: 128
+        x: 480
+        y: 192
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: b9a3447651895c280800000000000000
+      spriteID: 27289c4c51e780044ae26857baad2dfa
       internalID: -9023639060672660837
       vertices: []
       indices: 
@@ -2887,18 +3006,19 @@ TextureImporter:
       name: TX Tileset Ground_103
       rect:
         serializedVersion: 2
-        x: 256
-        y: 128
+        x: 0
+        y: 160
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 6badd4c213b6c0d70800000000000000
+      spriteID: 1b081301aad48554ea5363f98498b68b
       internalID: 9010694813402389174
       vertices: []
       indices: 
@@ -2908,18 +3028,19 @@ TextureImporter:
       name: TX Tileset Ground_104
       rect:
         serializedVersion: 2
-        x: 320
-        y: 128
+        x: 128
+        y: 160
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 77522e072bee7e060800000000000000
+      spriteID: ac26ba6eaafdbb44eb70a1038c767a7c
       internalID: 6982812197426701687
       vertices: []
       indices: 
@@ -2929,18 +3050,19 @@ TextureImporter:
       name: TX Tileset Ground_105
       rect:
         serializedVersion: 2
-        x: 352
-        y: 128
+        x: 160
+        y: 160
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 7972f33b0c979b710800000000000000
+      spriteID: e0365cd05b06a7c4b9c7a81ae4aeeb6a
       internalID: 1709531402111756183
       vertices: []
       indices: 
@@ -2950,18 +3072,19 @@ TextureImporter:
       name: TX Tileset Ground_106
       rect:
         serializedVersion: 2
-        x: 416
-        y: 128
+        x: 192
+        y: 160
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: f577ee1091c2a59b0800000000000000
+      spriteID: bdd02247ab91c264fb1be541be25ef4d
       internalID: -5090707942870714529
       vertices: []
       indices: 
@@ -2971,18 +3094,19 @@ TextureImporter:
       name: TX Tileset Ground_107
       rect:
         serializedVersion: 2
-        x: 480
-        y: 128
+        x: 224
+        y: 160
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 6a9a00ef8103501b0800000000000000
+      spriteID: 4dfd5d283d4aaef42b8b64a42496f224
       internalID: -5691089670213949018
       vertices: []
       indices: 
@@ -2992,24 +3116,19 @@ TextureImporter:
       name: TX Tileset Ground_108
       rect:
         serializedVersion: 2
-        x: 0
-        y: 96
+        x: 256
+        y: 160
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
-      physicsShape:
-      - - {x: -12, y: 16}
-        - {x: -16, y: 13}
-        - {x: -16, y: -13}
-        - {x: -13, y: -16}
-        - {x: 16, y: -16}
-        - {x: 16, y: 16}
+      physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 5aa6e0ce062e00bb0800000000000000
+      spriteID: 73408988b147e7f45bbec3f3ae5d343c
       internalID: -4971725082711922011
       vertices: []
       indices: 
@@ -3019,18 +3138,19 @@ TextureImporter:
       name: TX Tileset Ground_109
       rect:
         serializedVersion: 2
-        x: 32
-        y: 96
+        x: 352
+        y: 160
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 15620afce5aeb9d00800000000000000
+      spriteID: 08ab595250e7fd843872d8a37d121053
       internalID: 980635036814419537
       vertices: []
       indices: 
@@ -3040,24 +3160,19 @@ TextureImporter:
       name: TX Tileset Ground_110
       rect:
         serializedVersion: 2
-        x: 64
-        y: 96
+        x: 416
+        y: 160
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
-      physicsShape:
-      - - {x: -16, y: 16}
-        - {x: -16, y: -16}
-        - {x: 13, y: -16}
-        - {x: 16, y: -12}
-        - {x: 16, y: 13}
-        - {x: 12, y: 16}
+      physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: c385230bf8c2eb6e0800000000000000
+      spriteID: 0a15f8b7c2439f643a0d2c304847230f
       internalID: -1819968203763066820
       vertices: []
       indices: 
@@ -3067,18 +3182,19 @@ TextureImporter:
       name: TX Tileset Ground_111
       rect:
         serializedVersion: 2
-        x: 128
-        y: 96
+        x: 480
+        y: 160
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 3861495d030d21980800000000000000
+      spriteID: f6812138261443242b5c0cfc75b35e31
       internalID: -8569558232772372861
       vertices: []
       indices: 
@@ -3088,18 +3204,19 @@ TextureImporter:
       name: TX Tileset Ground_112
       rect:
         serializedVersion: 2
-        x: 160
-        y: 96
+        x: 128
+        y: 128
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 7a83a0742d0fd15c0800000000000000
+      spriteID: d6ac4dd58dd8c2445b0802caa672f7cb
       internalID: -4242970487987488601
       vertices: []
       indices: 
@@ -3109,18 +3226,19 @@ TextureImporter:
       name: TX Tileset Ground_113
       rect:
         serializedVersion: 2
-        x: 192
-        y: 96
+        x: 160
+        y: 128
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: e0758a6a628b261e0800000000000000
+      spriteID: 22491e449c6c7874784ca59243f115c8
       internalID: -2205998391313803506
       vertices: []
       indices: 
@@ -3130,18 +3248,19 @@ TextureImporter:
       name: TX Tileset Ground_114
       rect:
         serializedVersion: 2
-        x: 224
-        y: 96
+        x: 192
+        y: 128
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 94752ca1ce7fa5660800000000000000
+      spriteID: 240a90603aee4244cbe12c6a0ad10632
       internalID: 7375479933205894985
       vertices: []
       indices: 
@@ -3151,18 +3270,19 @@ TextureImporter:
       name: TX Tileset Ground_115
       rect:
         serializedVersion: 2
-        x: 256
-        y: 96
+        x: 224
+        y: 128
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 7159069a4d8550040800000000000000
+      spriteID: 0e0bd62d33060ad4da923a731e4f6103
       internalID: 4613191063708931351
       vertices: []
       indices: 
@@ -3172,18 +3292,19 @@ TextureImporter:
       name: TX Tileset Ground_116
       rect:
         serializedVersion: 2
-        x: 320
-        y: 96
+        x: 256
+        y: 128
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 92b2865b482461bc0800000000000000
+      spriteID: d0c72e851309d2d4dac99cd213f61595
       internalID: -3812786896775926999
       vertices: []
       indices: 
@@ -3193,18 +3314,19 @@ TextureImporter:
       name: TX Tileset Ground_117
       rect:
         serializedVersion: 2
-        x: 416
-        y: 96
+        x: 320
+        y: 128
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 8c2678191c8e60440800000000000000
+      spriteID: 68bd33acc9a1bda4a95197e9d0a8e3e9
       internalID: 4901861162507264712
       vertices: []
       indices: 
@@ -3214,18 +3336,19 @@ TextureImporter:
       name: TX Tileset Ground_118
       rect:
         serializedVersion: 2
-        x: 128
-        y: 64
+        x: 352
+        y: 128
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 4276bf53ce8fe32c0800000000000000
+      spriteID: 94111f214d8abbf45b2f571f7458e0b9
       internalID: -4449845688393832668
       vertices: []
       indices: 
@@ -3235,18 +3358,19 @@ TextureImporter:
       name: TX Tileset Ground_119
       rect:
         serializedVersion: 2
-        x: 160
-        y: 64
+        x: 416
+        y: 128
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 0a487a2016a03df00800000000000000
+      spriteID: 4facfe652d0258b4fa728b555be1c0b7
       internalID: 1140266542427505824
       vertices: []
       indices: 
@@ -3256,18 +3380,19 @@ TextureImporter:
       name: TX Tileset Ground_120
       rect:
         serializedVersion: 2
-        x: 192
-        y: 64
+        x: 480
+        y: 128
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: f60145d44bc183360800000000000000
+      spriteID: a96776bfc541e4a46b61f16f50421c14
       internalID: 7149495969167708271
       vertices: []
       indices: 
@@ -3277,18 +3402,19 @@ TextureImporter:
       name: TX Tileset Ground_121
       rect:
         serializedVersion: 2
-        x: 224
-        y: 64
+        x: 0
+        y: 96
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 5c3144f26243f05b0800000000000000
+      spriteID: 1e57913952106724a803d406cef10376
       internalID: -5400040089587543099
       vertices: []
       indices: 
@@ -3298,18 +3424,19 @@ TextureImporter:
       name: TX Tileset Ground_122
       rect:
         serializedVersion: 2
-        x: 256
-        y: 64
+        x: 32
+        y: 96
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 6ac50d5b82bdbdf20800000000000000
+      spriteID: 6eef440f8718d0040be320010c8c0f8b
       internalID: 3448590907577752742
       vertices: []
       indices: 
@@ -3319,18 +3446,19 @@ TextureImporter:
       name: TX Tileset Ground_123
       rect:
         serializedVersion: 2
-        x: 288
-        y: 64
+        x: 64
+        y: 96
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: f1b89e98db4f6e970800000000000000
+      spriteID: 0932079b10902c640a24db9bc951c926
       internalID: 8783977218132511519
       vertices: []
       indices: 
@@ -3340,18 +3468,19 @@ TextureImporter:
       name: TX Tileset Ground_124
       rect:
         serializedVersion: 2
-        x: 320
-        y: 64
+        x: 128
+        y: 96
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: dcc6c7b1e7f4eafe0800000000000000
+      spriteID: f51c73eb6bb2dfc44892ca38d2e7b2d5
       internalID: -1175915049651508019
       vertices: []
       indices: 
@@ -3361,18 +3490,19 @@ TextureImporter:
       name: TX Tileset Ground_125
       rect:
         serializedVersion: 2
-        x: 352
-        y: 64
+        x: 160
+        y: 96
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 5f3b8d9ecda02ad80800000000000000
+      spriteID: 810ffbbf417e6924fa59b3e5438c67c8
       internalID: -8241012424202210315
       vertices: []
       indices: 
@@ -3382,18 +3512,19 @@ TextureImporter:
       name: TX Tileset Ground_126
       rect:
         serializedVersion: 2
-        x: 384
-        y: 64
+        x: 192
+        y: 96
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: a66cd494e7baf0c90800000000000000
+      spriteID: dc37bd5ad1f7aff46986106330004273
       internalID: -7201348720258070934
       vertices: []
       indices: 
@@ -3403,18 +3534,19 @@ TextureImporter:
       name: TX Tileset Ground_127
       rect:
         serializedVersion: 2
-        x: 416
-        y: 64
+        x: 224
+        y: 96
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 5021b2df92569aa60800000000000000
+      spriteID: b51cdd12cc55b9d4c892e0e220175fc8
       internalID: 7685785470099984901
       vertices: []
       indices: 
@@ -3424,18 +3556,19 @@ TextureImporter:
       name: TX Tileset Ground_128
       rect:
         serializedVersion: 2
-        x: 448
-        y: 64
+        x: 256
+        y: 96
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 5c28cdf1fbdcedd60800000000000000
+      spriteID: 10110ecc4d921cf458458026c7cfa568
       internalID: 7916991415720903365
       vertices: []
       indices: 
@@ -3445,18 +3578,19 @@ TextureImporter:
       name: TX Tileset Ground_129
       rect:
         serializedVersion: 2
-        x: 480
-        y: 64
+        x: 320
+        y: 96
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: edf2b1f3309164b40800000000000000
+      spriteID: a66bab26ab27c8b4aa728a3ce28492ff
       internalID: 5424050302948683742
       vertices: []
       indices: 
@@ -3466,18 +3600,19 @@ TextureImporter:
       name: TX Tileset Ground_130
       rect:
         serializedVersion: 2
-        x: 128
-        y: 32
+        x: 416
+        y: 96
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: ab9a4f7bfd1fbaa10800000000000000
+      spriteID: 163ca27e3bc2ca64fa1341ac654e84c9
       internalID: 1921895609169914298
       vertices: []
       indices: 
@@ -3487,18 +3622,19 @@ TextureImporter:
       name: TX Tileset Ground_131
       rect:
         serializedVersion: 2
-        x: 192
-        y: 32
+        x: 128
+        y: 64
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: a5a9597d0a6ec24d0800000000000000
+      spriteID: 7d3fd35ff2119424b8bef8f6af9ceeea
       internalID: -3157895660207498662
       vertices: []
       indices: 
@@ -3508,18 +3644,19 @@ TextureImporter:
       name: TX Tileset Ground_132
       rect:
         serializedVersion: 2
-        x: 224
-        y: 32
+        x: 160
+        y: 64
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: ad927e8ebde252460800000000000000
+      spriteID: 27cfa55a78b2500479cad6b9285d75db
       internalID: 7216225499971267034
       vertices: []
       indices: 
@@ -3529,18 +3666,19 @@ TextureImporter:
       name: TX Tileset Ground_133
       rect:
         serializedVersion: 2
-        x: 256
-        y: 32
+        x: 192
+        y: 64
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: a7b84c3e46eebe3b0800000000000000
+      spriteID: 164304301303354478d3ad15b2fb6b0a
       internalID: -5482026004307997830
       vertices: []
       indices: 
@@ -3550,18 +3688,19 @@ TextureImporter:
       name: TX Tileset Ground_134
       rect:
         serializedVersion: 2
-        x: 320
-        y: 32
+        x: 224
+        y: 64
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 6c8f3e980ba911920800000000000000
+      spriteID: 10be3882ce4f5ca49b04205da157c556
       internalID: 2959316513177467078
       vertices: []
       indices: 
@@ -3571,18 +3710,19 @@ TextureImporter:
       name: TX Tileset Ground_135
       rect:
         serializedVersion: 2
-        x: 416
-        y: 32
+        x: 256
+        y: 64
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 030de91d8c9c4e1f0800000000000000
+      spriteID: 89f305afb10fd1741877776e00af4ac9
       internalID: -1016465751531401168
       vertices: []
       indices: 
@@ -3592,18 +3732,19 @@ TextureImporter:
       name: TX Tileset Ground_136
       rect:
         serializedVersion: 2
-        x: 448
-        y: 32
+        x: 288
+        y: 64
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: bde8c99ba857a04c0800000000000000
+      spriteID: b6fec0a085f28bd4aa7f6809ccd89333
       internalID: -4320511653828587813
       vertices: []
       indices: 
@@ -3613,18 +3754,19 @@ TextureImporter:
       name: TX Tileset Ground_137
       rect:
         serializedVersion: 2
-        x: 480
-        y: 32
+        x: 320
+        y: 64
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: def89bc88160297a0800000000000000
+      spriteID: b834f4474fefc884aa7a7b912a453549
       internalID: -6372023820265877523
       vertices: []
       indices: 
@@ -3634,18 +3776,19 @@ TextureImporter:
       name: TX Tileset Ground_138
       rect:
         serializedVersion: 2
-        x: 128
-        y: 0
+        x: 352
+        y: 64
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 1a3bbecc70a8fe380800000000000000
+      spriteID: 024147dc6eff5f846b085b322550c35a
       internalID: -8939774969199742047
       vertices: []
       indices: 
@@ -3655,18 +3798,19 @@ TextureImporter:
       name: TX Tileset Ground_139
       rect:
         serializedVersion: 2
-        x: 160
-        y: 0
+        x: 384
+        y: 64
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: e7ce0b6c9760c21b0800000000000000
+      spriteID: e964d3c194c9946489ac8b26b87a79b4
       internalID: -5680157909926744962
       vertices: []
       indices: 
@@ -3676,18 +3820,19 @@ TextureImporter:
       name: TX Tileset Ground_140
       rect:
         serializedVersion: 2
-        x: 192
-        y: 0
+        x: 416
+        y: 64
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 97c1f376b2ff5f500800000000000000
+      spriteID: eb8921178112cbc4cae5b329bbcb75b0
       internalID: 429529901364616313
       vertices: []
       indices: 
@@ -3697,18 +3842,19 @@ TextureImporter:
       name: TX Tileset Ground_141
       rect:
         serializedVersion: 2
-        x: 224
-        y: 0
+        x: 448
+        y: 64
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 02fb38a0609157860800000000000000
+      spriteID: 1c34d780239998b43b0addde1aa94294
       internalID: 7526949865956556576
       vertices: []
       indices: 
@@ -3718,18 +3864,19 @@ TextureImporter:
       name: TX Tileset Ground_142
       rect:
         serializedVersion: 2
-        x: 256
-        y: 0
+        x: 480
+        y: 64
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: e407b6e27dcbafcf0800000000000000
+      spriteID: 670013b220fa17c4392a2fcae038f7dc
       internalID: -217653999591264178
       vertices: []
       indices: 
@@ -3739,18 +3886,19 @@ TextureImporter:
       name: TX Tileset Ground_143
       rect:
         serializedVersion: 2
-        x: 288
-        y: 0
+        x: 0
+        y: 32
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: a825e39504839a120800000000000000
+      spriteID: c9692e20ecd2f694cb10befd8e9b619e
       internalID: 2425531723342041738
       vertices: []
       indices: 
@@ -3760,18 +3908,19 @@ TextureImporter:
       name: TX Tileset Ground_144
       rect:
         serializedVersion: 2
-        x: 320
-        y: 0
+        x: 32
+        y: 32
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: b693fe58847dcb7e0800000000000000
+      spriteID: d283f95de76551d4c81e76c90ce388db
       internalID: -1748285848841930389
       vertices: []
       indices: 
@@ -3781,18 +3930,19 @@ TextureImporter:
       name: TX Tileset Ground_145
       rect:
         serializedVersion: 2
-        x: 352
-        y: 0
+        x: 64
+        y: 32
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 5779a8b5c0a63e670800000000000000
+      spriteID: e139f85d2f7ccc442aee7e099b538c01
       internalID: 8566807517496776565
       vertices: []
       indices: 
@@ -3802,18 +3952,19 @@ TextureImporter:
       name: TX Tileset Ground_146
       rect:
         serializedVersion: 2
-        x: 416
-        y: 0
+        x: 128
+        y: 32
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: a8c389319a787eca0800000000000000
+      spriteID: 13f19e510bf79c7429ce1f92b84fb92b
       internalID: -5987668019317818230
       vertices: []
       indices: 
@@ -3823,18 +3974,19 @@ TextureImporter:
       name: TX Tileset Ground_147
       rect:
         serializedVersion: 2
-        x: 448
-        y: 0
+        x: 192
+        y: 32
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 92ebb68ebf7774a20800000000000000
+      spriteID: eefac013f7ac75149afe100264f1c276
       internalID: 3046535596759301673
       vertices: []
       indices: 
@@ -3844,18 +3996,19 @@ TextureImporter:
       name: TX Tileset Ground_148
       rect:
         serializedVersion: 2
-        x: 480
-        y: 0
+        x: 224
+        y: 32
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 0724dfcde2da2b290800000000000000
+      spriteID: 3fbd1738415923145a649c82b24acd06
       internalID: -7876042381529890192
       vertices: []
       indices: 
@@ -3865,25 +4018,19 @@ TextureImporter:
       name: TX Tileset Ground_149
       rect:
         serializedVersion: 2
-        x: 128
-        y: 480
+        x: 256
+        y: 32
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
-      physicsShape:
-      - - {x: -11, y: 16}
-        - {x: -15, y: 13}
-        - {x: -15, y: -5}
-        - {x: -16, y: -7}
-        - {x: -16, y: -16}
-        - {x: 16, y: -16}
-        - {x: 16, y: 16}
+      physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: b9f82038b7b623b00800000000000000
+      spriteID: 2bf7c984478671543b84073b43af9965
       internalID: 806825461475872667
       vertices: []
       indices: 
@@ -3893,23 +4040,19 @@ TextureImporter:
       name: TX Tileset Ground_150
       rect:
         serializedVersion: 2
-        x: 160
-        y: 480
+        x: 320
+        y: 32
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
-      physicsShape:
-      - - {x: -16, y: 16}
-        - {x: -16, y: -16}
-        - {x: 15, y: -16}
-        - {x: 15, y: 13}
-        - {x: 11, y: 16}
+      physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: e1bbbc41fae21a440800000000000000
+      spriteID: 337ebe5d90e6fce4592b34e27759c189
       internalID: 4945285195332565790
       vertices: []
       indices: 
@@ -3919,25 +4062,19 @@ TextureImporter:
       name: TX Tileset Ground_151
       rect:
         serializedVersion: 2
-        x: 128
-        y: 448
+        x: 416
+        y: 32
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
-      physicsShape:
-      - - {x: -16, y: 16}
-        - {x: -16, y: -1}
-        - {x: -14, y: -7}
-        - {x: -11, y: -9}
-        - {x: -11, y: -16}
-        - {x: 16, y: -16}
-        - {x: 16, y: 16}
+      physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 4a8285f384e91d000800000000000000
+      spriteID: bac4cb2a2f6cd924a85abc688627a9f4
       internalID: 59002303270103204
       vertices: []
       indices: 
@@ -3947,26 +4084,19 @@ TextureImporter:
       name: TX Tileset Ground_152
       rect:
         serializedVersion: 2
-        x: 160
-        y: 448
+        x: 448
+        y: 32
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
-      physicsShape:
-      - - {x: 16, y: 16}
-        - {x: -16, y: 16}
-        - {x: -16, y: -15}
-        - {x: 0, y: -15}
-        - {x: 0, y: -10}
-        - {x: 12, y: -8}
-        - {x: 14, y: -6}
-        - {x: 16, y: 1}
+      physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 07b3615ed4c6b9b60800000000000000
+      spriteID: 1c008915c0313cd4ea6b26fce8c4d50d
       internalID: 7753910265260161904
       vertices: []
       indices: 
@@ -3976,27 +4106,19 @@ TextureImporter:
       name: TX Tileset Ground_153
       rect:
         serializedVersion: 2
-        x: 224
-        y: 480
+        x: 480
+        y: 32
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
-      physicsShape:
-      - - {x: -12, y: 16}
-        - {x: -16, y: 13}
-        - {x: -16, y: -3}
-        - {x: -13, y: -8}
-        - {x: -13, y: -14}
-        - {x: -14, y: -16}
-        - {x: 16, y: -16}
-        - {x: 16, y: 13}
-        - {x: 12, y: 16}
+      physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: d3f13ead3578395b0800000000000000
+      spriteID: e028dd1102f991349ab68ff72bf02d53
       internalID: -5362793937043775683
       vertices: []
       indices: 
@@ -4006,29 +4128,19 @@ TextureImporter:
       name: TX Tileset Ground_154
       rect:
         serializedVersion: 2
-        x: 224
-        y: 448
+        x: 128
+        y: 0
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
-      physicsShape:
-      - - {x: -16, y: 16}
-        - {x: -16, y: 1}
-        - {x: -15, y: -5}
-        - {x: -13, y: -8}
-        - {x: -12, y: -13}
-        - {x: -8, y: -16}
-        - {x: 6, y: -16}
-        - {x: 10, y: -13}
-        - {x: 14, y: -8}
-        - {x: 16, y: 1}
-        - {x: 16, y: 16}
+      physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 8f02cd7a04a71d340800000000000000
+      spriteID: 33ddc0a5b11ba5344b0a76f8baa436d0
       internalID: 4886821488786415864
       vertices: []
       indices: 
@@ -4038,27 +4150,19 @@ TextureImporter:
       name: TX Tileset Ground_155
       rect:
         serializedVersion: 2
-        x: 288
-        y: 480
+        x: 160
+        y: 0
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
-      physicsShape:
-      - - {x: -12, y: 16}
-        - {x: -16, y: 13}
-        - {x: -16, y: 0}
-        - {x: -15, y: -5}
-        - {x: -13, y: -8}
-        - {x: -12, y: -13}
-        - {x: -8, y: -16}
-        - {x: 16, y: -16}
-        - {x: 16, y: 16}
+      physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 2a5b948bad48d2310800000000000000
+      spriteID: f8c35c07921c08446a7a9decf1e4a597
       internalID: 1381906735602185634
       vertices: []
       indices: 
@@ -4068,28 +4172,19 @@ TextureImporter:
       name: TX Tileset Ground_156
       rect:
         serializedVersion: 2
-        x: 320
-        y: 480
+        x: 192
+        y: 0
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
-      physicsShape:
-      - - {x: -16, y: 16}
-        - {x: -16, y: -16}
-        - {x: 6, y: -16}
-        - {x: 13, y: -10}
-        - {x: 13, y: -4}
-        - {x: 11, y: -3}
-        - {x: 11, y: 3}
-        - {x: 14, y: 7}
-        - {x: 14, y: 13}
-        - {x: 10, y: 16}
+      physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: b0884d1f22c330530800000000000000
+      spriteID: 0d043b451b0d6b946809444fbb4a6c92
       internalID: 3819963029724104715
       vertices: []
       indices: 
@@ -4099,27 +4194,19 @@ TextureImporter:
       name: TX Tileset Ground_157
       rect:
         serializedVersion: 2
-        x: 0
-        y: 32
+        x: 224
+        y: 0
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
-      physicsShape:
-      - - {x: -12, y: 16}
-        - {x: -16, y: 13}
-        - {x: -16, y: -1}
-        - {x: -15, y: -5}
-        - {x: -12, y: -9}
-        - {x: -12, y: -13}
-        - {x: -9, y: -16}
-        - {x: 16, y: -16}
-        - {x: 16, y: 16}
+      physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 05c133865be237e41b35f7c9ecd38798
+      spriteID: 88ab80ccb971e214e95c0b95c8893162
       internalID: -420446242
       vertices: []
       indices: 
@@ -4129,22 +4216,19 @@ TextureImporter:
       name: TX Tileset Ground_158
       rect:
         serializedVersion: 2
-        x: 32
-        y: 32
+        x: 256
+        y: 0
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
-      physicsShape:
-      - - {x: -16, y: 16}
-        - {x: -16, y: -15}
-        - {x: 16, y: -15}
-        - {x: 16, y: 16}
+      physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 118963baf451daa489bafdb7c407d2c3
+      spriteID: 364eb93ee3b237144977143c13cb5f28
       internalID: -1965696634
       vertices: []
       indices: 
@@ -4154,18 +4238,19 @@ TextureImporter:
       name: TX Tileset Ground_159
       rect:
         serializedVersion: 2
-        x: 128
-        y: 384
+        x: 288
+        y: 0
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: eac9bb51710390642b954a9d864cbe18
+      spriteID: eea89cec2f3594048b7d55c9bd4a27e5
       internalID: 1710208027
       vertices: []
       indices: 
@@ -4175,18 +4260,19 @@ TextureImporter:
       name: TX Tileset Ground_160
       rect:
         serializedVersion: 2
-        x: 384
-        y: 480
+        x: 320
+        y: 0
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 5b2899af7ab7e2f4d87c0e2f84b7d433
+      spriteID: cc72132baaed3564db6d960a2020a23a
       internalID: 511756479
       vertices: []
       indices: 
@@ -4196,18 +4282,19 @@ TextureImporter:
       name: TX Tileset Ground_161
       rect:
         serializedVersion: 2
-        x: 416
-        y: 480
+        x: 352
+        y: 0
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 990ca4755326bc04184e37f90fcfc33b
+      spriteID: 20653cd8af4388a42a9097815d0020b6
       internalID: 1589211917
       vertices: []
       indices: 
@@ -4217,27 +4304,19 @@ TextureImporter:
       name: TX Tileset Ground_162
       rect:
         serializedVersion: 2
-        x: 384
-        y: 448
+        x: 416
+        y: 0
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
-      physicsShape:
-      - - {x: -16, y: 16}
-        - {x: -16, y: 8}
-        - {x: -6, y: -1}
-        - {x: -6, y: -6}
-        - {x: -1, y: -10}
-        - {x: 5, y: -10}
-        - {x: 11, y: -16}
-        - {x: 16, y: -16}
-        - {x: 16, y: 16}
+      physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: ee0fd3ccfabb79b4bb1bea74a646e2d2
+      spriteID: 5105e3cbc6b686047a4e2128d2a0042e
       internalID: 1892006572
       vertices: []
       indices: 
@@ -4247,26 +4326,19 @@ TextureImporter:
       name: TX Tileset Ground_163
       rect:
         serializedVersion: 2
-        x: 416
-        y: 448
+        x: 448
+        y: 0
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
-      physicsShape:
-      - - {x: -16, y: 16}
-        - {x: -16, y: -16}
-        - {x: -2, y: -16}
-        - {x: 6, y: -7}
-        - {x: 8, y: -2}
-        - {x: 8, y: 8}
-        - {x: 14, y: 10}
-        - {x: 16, y: 16}
+      physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 16050521cb1cb9a49a91695e672baec3
+      spriteID: 52c7ca868681a5a48a4dcfe913580db5
       internalID: -1510705326
       vertices: []
       indices: 
@@ -4276,30 +4348,26 @@ TextureImporter:
       name: TX Tileset Ground_164
       rect:
         serializedVersion: 2
-        x: 64
-        y: 32
+        x: 480
+        y: 0
         width: 32
         height: 32
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
-      physicsShape:
-      - - {x: -16, y: 16}
-        - {x: -16, y: -15}
-        - {x: 7, y: -15}
-        - {x: 16, y: -7}
-        - {x: 16, y: 13}
-        - {x: 12, y: 16}
+      physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 4254d8a43c88ab7408651856a9981b1a
+      spriteID: f176e2405b86d8746a8641a6395d08a9
       internalID: 1042860597
       vertices: []
       indices: 
       edges: []
       weights: []
     outline: []
+    customData: 
     physicsShape: []
     bones: []
     spriteID: ea4b85c07eaa3d14b9704023beb1813a
@@ -4309,182 +4377,178 @@ TextureImporter:
     edges: []
     weights: []
     secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":32.0,"y":32.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      TX Tileset Ground_51: -2198753249273810656
-      TX Tileset Ground_14: -7833218270530847676
-      TX Tileset Ground_50: 724395971767576797
-      TX Tileset Ground_2: 21300030
-      TX Tileset Ground_4: -8333202958171376367
-      TX Tileset Ground_42: 2388695207056086460
-      TX Tileset Ground_133: -5482026004307997830
-      TX Tileset Ground_46: -6729147656762955551
-      TX Tileset Ground_55: 4231137850718434698
-      TX Tileset Ground_147: 3046535596759301673
-      TX Tileset Ground_143: 2425531723342041738
-      TX Tileset Ground_6: -2094381130127968046
-      TX Tileset Ground_140: 429529901364616313
-      TX Tileset Ground_7: 1847422516908647653
-      TX Tileset Ground_73: 2621677188706217278
-      TX Tileset Ground_123: 8783977218132511519
-      TX Tileset Ground_19: -196723265562317597
-      TX Tileset Ground_75: -2380205324166180567
-      TX Tileset Ground_45: 874295106669199187
-      TX Tileset Ground_135: -1016465751531401168
-      TX Tileset Ground_38: -8022950323857649113
-      TX Tileset Ground_137: -6372023820265877523
-      TX Tileset Ground_87: 9182412978704800464
-      TX Tileset Ground_97: 2391168199951930681
-      TX Tileset Ground_47: 6733411465557643103
-      TX Tileset Ground_126: -7201348720258070934
-      TX Tileset Ground_27: -4052481170798748698
-      TX Tileset Ground_88: -4688770256011149041
-      TX Tileset Ground_128: 7916991415720903365
-      TX Tileset Ground_72: 6589154805462139212
+      TX Tileset Ground_0: 8652677587666043219
+      TX Tileset Ground_1: -7190719572971877601
+      TX Tileset Ground_10: -8050565165637369036
+      TX Tileset Ground_100: -3436862730290116494
       TX Tileset Ground_101: -4074374073859113712
-      TX Tileset Ground_74: -1853060765068681175
-      TX Tileset Ground_63: -8399431015594367256
-      TX Tileset Ground_5: -1729818555723472959
-      TX Tileset Ground_35: -3849982780482135931
-      TX Tileset Ground_69: -6181067188798870218
-      TX Tileset Ground_129: 5424050302948683742
-      TX Tileset Ground_160: 511756479
-      TX Tileset Ground_86: 3385635046494675186
-      TX Tileset Ground_39: -2423524305584377400
-      TX Tileset Ground_122: 3448590907577752742
-      TX Tileset Ground_124: -1175915049651508019
+      TX Tileset Ground_102: -9023639060672660837
+      TX Tileset Ground_103: 9010694813402389174
+      TX Tileset Ground_104: 6982812197426701687
+      TX Tileset Ground_105: 1709531402111756183
+      TX Tileset Ground_106: -5090707942870714529
       TX Tileset Ground_107: -5691089670213949018
-      TX Tileset Ground_94: 9008423240310693086
-      TX Tileset Ground_16: -347825661036356991
-      TX Tileset Ground_18: 5918128945180904696
-      TX Tileset Ground_163: -1510705326
-      TX Tileset Ground_145: 8566807517496776565
+      TX Tileset Ground_108: -4971725082711922011
+      TX Tileset Ground_109: 980635036814419537
+      TX Tileset Ground_11: -8396435236039822241
+      TX Tileset Ground_110: -1819968203763066820
       TX Tileset Ground_111: -8569558232772372861
-      TX Tileset Ground_44: 3938328931581856909
-      TX Tileset Ground_65: -8830748653819333967
-      TX Tileset Ground_118: -4449845688393832668
+      TX Tileset Ground_112: -4242970487987488601
+      TX Tileset Ground_113: -2205998391313803506
+      TX Tileset Ground_114: 7375479933205894985
       TX Tileset Ground_115: 4613191063708931351
-      TX Tileset Ground_164: 1042860597
-      TX Tileset Ground_71: 8728165661185051936
+      TX Tileset Ground_116: -3812786896775926999
+      TX Tileset Ground_117: 4901861162507264712
+      TX Tileset Ground_118: -4449845688393832668
+      TX Tileset Ground_119: 1140266542427505824
+      TX Tileset Ground_12: -9153956920074294983
+      TX Tileset Ground_120: 7149495969167708271
+      TX Tileset Ground_121: -5400040089587543099
+      TX Tileset Ground_122: 3448590907577752742
+      TX Tileset Ground_123: 8783977218132511519
+      TX Tileset Ground_124: -1175915049651508019
+      TX Tileset Ground_125: -8241012424202210315
+      TX Tileset Ground_126: -7201348720258070934
+      TX Tileset Ground_127: 7685785470099984901
+      TX Tileset Ground_128: 7916991415720903365
+      TX Tileset Ground_129: 5424050302948683742
+      TX Tileset Ground_13: -8999735593184069852
+      TX Tileset Ground_130: 1921895609169914298
+      TX Tileset Ground_131: -3157895660207498662
+      TX Tileset Ground_132: 7216225499971267034
+      TX Tileset Ground_133: -5482026004307997830
+      TX Tileset Ground_134: 2959316513177467078
+      TX Tileset Ground_135: -1016465751531401168
+      TX Tileset Ground_136: -4320511653828587813
+      TX Tileset Ground_137: -6372023820265877523
+      TX Tileset Ground_138: -8939774969199742047
+      TX Tileset Ground_139: -5680157909926744962
+      TX Tileset Ground_14: -7833218270530847676
+      TX Tileset Ground_140: 429529901364616313
       TX Tileset Ground_141: 7526949865956556576
       TX Tileset Ground_142: -217653999591264178
-      TX Tileset Ground_25: -259457527002324357
-      TX Tileset Ground_53: -7027587817463407376
-      TX Tileset Ground_67: 2587240053332743978
-      TX Tileset Ground_64: -3205075110183578529
-      TX Tileset Ground_89: 6575092827529791281
-      TX Tileset Ground_138: -8939774969199742047
-      TX Tileset Ground_29: 6940204112378467682
-      TX Tileset Ground_132: 7216225499971267034
-      TX Tileset Ground_20: 8488225499019129969
-      TX Tileset Ground_76: -4778860337595634186
-      TX Tileset Ground_98: 6553786546769284172
-      TX Tileset Ground_136: -4320511653828587813
-      TX Tileset Ground_157: -420446242
-      TX Tileset Ground_28: -1007057309747945417
-      TX Tileset Ground_9: 6831165330611300861
-      TX Tileset Ground_84: -4858993238434676519
-      TX Tileset Ground_106: -5090707942870714529
-      TX Tileset Ground_26: -13934584404338259
-      TX Tileset Ground_91: -6300742171306219350
-      TX Tileset Ground_152: 7753910265260161904
-      TX Tileset Ground_30: 8508786041144346114
-      TX Tileset Ground_100: -3436862730290116494
-      TX Tileset Ground_23: -4457526041281723274
-      TX Tileset Ground_81: -8691193848492924058
-      TX Tileset Ground_149: 806825461475872667
-      TX Tileset Ground_1: -7190719572971877601
-      TX Tileset Ground_78: 8360274930078618278
-      TX Tileset Ground_82: 1220477180160559539
-      TX Tileset Ground_62: -1788669641975307430
-      TX Tileset Ground_79: -6604934492422798548
-      TX Tileset Ground_92: 6333894117215390091
-      TX Tileset Ground_15: -9164348248706466934
-      TX Tileset Ground_146: -5987668019317818230
-      TX Tileset Ground_60: 2249758793273999391
-      TX Tileset Ground_127: 7685785470099984901
-      TX Tileset Ground_139: -5680157909926744962
-      TX Tileset Ground_61: 7933787385540080387
-      TX Tileset Ground_68: 3061041135340136042
-      TX Tileset Ground_3: -6045269988124551188
-      TX Tileset Ground_33: -313657411623619123
-      TX Tileset Ground_77: 2367332489764980990
-      TX Tileset Ground_96: 2611585223625413014
-      TX Tileset Ground_109: 980635036814419537
-      TX Tileset Ground_134: 2959316513177467078
-      TX Tileset Ground_80: -8294162198892436036
-      TX Tileset Ground_99: 7887559656136022619
-      TX Tileset Ground_154: 4886821488786415864
-      TX Tileset Ground_52: -4497556999761050290
-      TX Tileset Ground_155: 1381906735602185634
-      TX Tileset Ground_120: 7149495969167708271
-      TX Tileset Ground_103: 9010694813402389174
-      TX Tileset Ground_105: 1709531402111756183
-      TX Tileset Ground_66: 5513663994605884462
-      TX Tileset Ground_17: -1766223703499644226
-      TX Tileset Ground_34: 2680479240211128120
-      TX Tileset Ground_119: 1140266542427505824
-      TX Tileset Ground_148: -7876042381529890192
-      TX Tileset Ground_13: -8999735593184069852
-      TX Tileset Ground_21: -2789702343601839361
-      TX Tileset Ground_70: 6635889702805988391
-      TX Tileset Ground_10: -8050565165637369036
-      TX Tileset Ground_59: 8287102861560281953
-      TX Tileset Ground_93: -165842842815409228
-      TX Tileset Ground_49: 6763524457684223202
-      TX Tileset Ground_153: -5362793937043775683
-      TX Tileset Ground_161: 1589211917
-      TX Tileset Ground_54: 6213293354356424504
-      TX Tileset Ground_121: -5400040089587543099
-      TX Tileset Ground_57: 7745744100132357953
-      TX Tileset Ground_104: 6982812197426701687
-      TX Tileset Ground_90: -1633380730122339552
-      TX Tileset Ground_12: -9153956920074294983
-      TX Tileset Ground_41: -575003177014463960
-      TX Tileset Ground_117: 4901861162507264712
-      TX Tileset Ground_159: 1710208027
-      TX Tileset Ground_48: 4444248008034445220
-      TX Tileset Ground_131: -3157895660207498662
-      TX Tileset Ground_58: -5207897238948500970
-      TX Tileset Ground_37: -8292312247121785769
-      TX Tileset Ground_31: -7931676834721962443
-      TX Tileset Ground_158: -1965696634
-      TX Tileset Ground_22: 4255777226033644358
-      TX Tileset Ground_110: -1819968203763066820
-      TX Tileset Ground_24: -6911323858483072790
-      TX Tileset Ground_56: 8607674749118053596
-      TX Tileset Ground_85: 5233809694316553341
-      TX Tileset Ground_156: 3819963029724104715
-      TX Tileset Ground_11: -8396435236039822241
-      TX Tileset Ground_36: -8646798722142287520
-      TX Tileset Ground_114: 7375479933205894985
-      TX Tileset Ground_32: -3948514355874604083
-      TX Tileset Ground_40: -4300877931917034039
-      TX Tileset Ground_162: 1892006572
-      TX Tileset Ground_112: -4242970487987488601
-      TX Tileset Ground_43: 1922864012054007380
-      TX Tileset Ground_83: -48007363876803032
-      TX Tileset Ground_102: -9023639060672660837
-      TX Tileset Ground_125: -8241012424202210315
-      TX Tileset Ground_108: -4971725082711922011
-      TX Tileset Ground_8: -5568849602974404179
-      TX Tileset Ground_0: 8652677587666043219
-      TX Tileset Ground_113: -2205998391313803506
-      TX Tileset Ground_116: -3812786896775926999
-      TX Tileset Ground_151: 59002303270103204
-      TX Tileset Ground_95: 2013731596871720695
+      TX Tileset Ground_143: 2425531723342041738
       TX Tileset Ground_144: -1748285848841930389
+      TX Tileset Ground_145: 8566807517496776565
+      TX Tileset Ground_146: -5987668019317818230
+      TX Tileset Ground_147: 3046535596759301673
+      TX Tileset Ground_148: -7876042381529890192
+      TX Tileset Ground_149: 806825461475872667
+      TX Tileset Ground_15: -9164348248706466934
       TX Tileset Ground_150: 4945285195332565790
-      TX Tileset Ground_130: 1921895609169914298
-  spritePackingTag: 
+      TX Tileset Ground_151: 59002303270103204
+      TX Tileset Ground_152: 7753910265260161904
+      TX Tileset Ground_153: -5362793937043775683
+      TX Tileset Ground_154: 4886821488786415864
+      TX Tileset Ground_155: 1381906735602185634
+      TX Tileset Ground_156: 3819963029724104715
+      TX Tileset Ground_157: -420446242
+      TX Tileset Ground_158: -1965696634
+      TX Tileset Ground_159: 1710208027
+      TX Tileset Ground_16: -347825661036356991
+      TX Tileset Ground_160: 511756479
+      TX Tileset Ground_161: 1589211917
+      TX Tileset Ground_162: 1892006572
+      TX Tileset Ground_163: -1510705326
+      TX Tileset Ground_164: 1042860597
+      TX Tileset Ground_17: -1766223703499644226
+      TX Tileset Ground_18: 5918128945180904696
+      TX Tileset Ground_19: -196723265562317597
+      TX Tileset Ground_2: 21300030
+      TX Tileset Ground_20: 8488225499019129969
+      TX Tileset Ground_21: -2789702343601839361
+      TX Tileset Ground_22: 4255777226033644358
+      TX Tileset Ground_23: -4457526041281723274
+      TX Tileset Ground_24: -6911323858483072790
+      TX Tileset Ground_25: -259457527002324357
+      TX Tileset Ground_26: -13934584404338259
+      TX Tileset Ground_27: -4052481170798748698
+      TX Tileset Ground_28: -1007057309747945417
+      TX Tileset Ground_29: 6940204112378467682
+      TX Tileset Ground_3: -6045269988124551188
+      TX Tileset Ground_30: 8508786041144346114
+      TX Tileset Ground_31: -7931676834721962443
+      TX Tileset Ground_32: -3948514355874604083
+      TX Tileset Ground_33: -313657411623619123
+      TX Tileset Ground_34: 2680479240211128120
+      TX Tileset Ground_35: -3849982780482135931
+      TX Tileset Ground_36: -8646798722142287520
+      TX Tileset Ground_37: -8292312247121785769
+      TX Tileset Ground_38: -8022950323857649113
+      TX Tileset Ground_39: -2423524305584377400
+      TX Tileset Ground_4: -8333202958171376367
+      TX Tileset Ground_40: -4300877931917034039
+      TX Tileset Ground_41: -575003177014463960
+      TX Tileset Ground_42: 2388695207056086460
+      TX Tileset Ground_43: 1922864012054007380
+      TX Tileset Ground_44: 3938328931581856909
+      TX Tileset Ground_45: 874295106669199187
+      TX Tileset Ground_46: -6729147656762955551
+      TX Tileset Ground_47: 6733411465557643103
+      TX Tileset Ground_48: 4444248008034445220
+      TX Tileset Ground_49: 6763524457684223202
+      TX Tileset Ground_5: -1729818555723472959
+      TX Tileset Ground_50: 724395971767576797
+      TX Tileset Ground_51: -2198753249273810656
+      TX Tileset Ground_52: -4497556999761050290
+      TX Tileset Ground_53: -7027587817463407376
+      TX Tileset Ground_54: 6213293354356424504
+      TX Tileset Ground_55: 4231137850718434698
+      TX Tileset Ground_56: 8607674749118053596
+      TX Tileset Ground_57: 7745744100132357953
+      TX Tileset Ground_58: -5207897238948500970
+      TX Tileset Ground_59: 8287102861560281953
+      TX Tileset Ground_6: -2094381130127968046
+      TX Tileset Ground_60: 2249758793273999391
+      TX Tileset Ground_61: 7933787385540080387
+      TX Tileset Ground_62: -1788669641975307430
+      TX Tileset Ground_63: -8399431015594367256
+      TX Tileset Ground_64: -3205075110183578529
+      TX Tileset Ground_65: -8830748653819333967
+      TX Tileset Ground_66: 5513663994605884462
+      TX Tileset Ground_67: 2587240053332743978
+      TX Tileset Ground_68: 3061041135340136042
+      TX Tileset Ground_69: -6181067188798870218
+      TX Tileset Ground_7: 1847422516908647653
+      TX Tileset Ground_70: 6635889702805988391
+      TX Tileset Ground_71: 8728165661185051936
+      TX Tileset Ground_72: 6589154805462139212
+      TX Tileset Ground_73: 2621677188706217278
+      TX Tileset Ground_74: -1853060765068681175
+      TX Tileset Ground_75: -2380205324166180567
+      TX Tileset Ground_76: -4778860337595634186
+      TX Tileset Ground_77: 2367332489764980990
+      TX Tileset Ground_78: 8360274930078618278
+      TX Tileset Ground_79: -6604934492422798548
+      TX Tileset Ground_8: -5568849602974404179
+      TX Tileset Ground_80: -8294162198892436036
+      TX Tileset Ground_81: -8691193848492924058
+      TX Tileset Ground_82: 1220477180160559539
+      TX Tileset Ground_83: -48007363876803032
+      TX Tileset Ground_84: -4858993238434676519
+      TX Tileset Ground_85: 5233809694316553341
+      TX Tileset Ground_86: 3385635046494675186
+      TX Tileset Ground_87: 9182412978704800464
+      TX Tileset Ground_88: -4688770256011149041
+      TX Tileset Ground_89: 6575092827529791281
+      TX Tileset Ground_9: 6831165330611300861
+      TX Tileset Ground_90: -1633380730122339552
+      TX Tileset Ground_91: -6300742171306219350
+      TX Tileset Ground_92: 6333894117215390091
+      TX Tileset Ground_93: -165842842815409228
+      TX Tileset Ground_94: 9008423240310693086
+      TX Tileset Ground_95: 2013731596871720695
+      TX Tileset Ground_96: 2611585223625413014
+      TX Tileset Ground_97: 2391168199951930681
+      TX Tileset Ground_98: 6553786546769284172
+      TX Tileset Ground_99: 7887559656136022619
+  mipmapLimitGroupName: 
   pSDRemoveMatte: 0
-  pSDShowRemoveMatteOption: 0
   userData: 
   assetBundleName: 
   assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 166114
-  packageName: Pixel Art Platformer - Village Props
-  packageVersion: 2.3.2
-  assetPath: Assets/Cainos/Pixel Art Platformer - Village Props/Texture/TX Tileset Ground.png
-  uploadId: 1000110
