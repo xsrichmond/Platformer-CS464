@@ -9672,7 +9672,7 @@ MonoBehaviour:
   virtualCamera: {fileID: 935529645}
   player: {fileID: 1454389100}
   causeText: {fileID: 1591992028}
-  timeLimit: 15
+  timeLimit: 300
 --- !u!1001 &1220353682
 PrefabInstance:
   m_ObjectHideFlags: 0
