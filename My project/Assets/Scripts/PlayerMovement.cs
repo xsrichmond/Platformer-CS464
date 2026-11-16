@@ -11,8 +11,9 @@ public class PlayerMovement : MonoBehaviour
     float horizontalMovement;
     
     [Header("Jumping")]
-    public float jumpPower = 10f;
+    public float jumpPower = 18f;
     public int maxJumps = 2;
+    public float doubleJumpPower = 13f;
     private int jumpsRemaining;
 
     [Header("GroundCheck")]
@@ -50,24 +51,23 @@ public class PlayerMovement : MonoBehaviour
 
     public void Jump(InputAction.CallbackContext context)
     {
-        if (jumpsRemaining > 0)
-        {
-
-        if (context.performed)
-        {
-            rb.linearVelocity = new Vector2(rb.linearVelocity.x, jumpPower);
-            jumpsRemaining--;
-        }
-        else if (context.canceled && rb.linearVelocity.y > 0) 
-        {
-            rb.linearVelocity = new Vector2(rb.linearVelocity.x, rb.linearVelocity.y * 0.5f);
-            jumpsRemaining--;
-        }
+    if (context.performed && jumpsRemaining > 0)
+    {
+        bool isFirstJump = jumpsRemaining == maxJumps;
+        float power = isFirstJump ? jumpPower : doubleJumpPower;
+        rb.linearVelocity = new Vector2(rb.linearVelocity.x, power);
+        jumpsRemaining--;
+    }
+    else if (context.canceled && rb.linearVelocity.y > 0)
+    {
+        
+        rb.linearVelocity = new Vector2(rb.linearVelocity.x, rb.linearVelocity.y * 0.5f);
+        jumpsRemaining--;
     }
     }
     private void GroundCheck()
     {
-        if(Physics2D.OverlapBox(groundCheckPos.position, groundCheckSize, 0, groundLayer));
+        if(Physics2D.OverlapBox(groundCheckPos.position, groundCheckSize, 0, groundLayer))
         {
             jumpsRemaining = maxJumps;
         }
