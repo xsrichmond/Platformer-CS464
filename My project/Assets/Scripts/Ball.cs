@@ -7,6 +7,7 @@ public class Ball : MonoBehaviour, IItem
 {
     public void Collect()
     {
+        SoundEffectManager.Play("Ball");
         Destroy(gameObject);
     }
     
