@@ -16,6 +16,7 @@ public class GameWin : MonoBehaviour
 
     public void YouWon()
     {
+        SoundEffectManager.Play("GameWin");
         gameEnd.StopTimer();
         virtualCamera.Follow = null;
         player.enabled = false;

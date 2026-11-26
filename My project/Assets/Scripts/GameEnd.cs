@@ -40,6 +40,7 @@ public class GameEnd : MonoBehaviour
         if (isGameOver) return; 
         isGameOver = true;
 
+        SoundEffectManager.Play("GameEnd");
         causeText.text = "YOU " + cause;
         virtualCamera.Follow = null;
         player.enabled = false;

@@ -6,6 +6,7 @@ using UnityEngine.InputSystem;
 public class PlayerMovement : MonoBehaviour
 {
     public Rigidbody2D rb;
+    bool isFacingRight = true;
     [Header("Movement")]
     public float moveSpeed = 5f;
     float horizontalMovement;
@@ -31,6 +32,7 @@ public class PlayerMovement : MonoBehaviour
         rb.linearVelocity = new Vector2(horizontalMovement * moveSpeed, rb.linearVelocity.y);
         GroundCheck();
         Gravity();
+        Flip();
     }
     private void Gravity()
     {
@@ -53,6 +55,7 @@ public class PlayerMovement : MonoBehaviour
     {
     if (context.performed && jumpsRemaining > 0)
     {
+        SoundEffectManager.Play("Jump");
         bool isFirstJump = jumpsRemaining == maxJumps;
         float power = isFirstJump ? jumpPower : doubleJumpPower;
         rb.linearVelocity = new Vector2(rb.linearVelocity.x, power);
@@ -70,6 +73,17 @@ public class PlayerMovement : MonoBehaviour
         if(Physics2D.OverlapBox(groundCheckPos.position, groundCheckSize, 0, groundLayer))
         {
             jumpsRemaining = maxJumps;
+        }
+    }
+
+    private void Flip()
+    {
+        if(isFacingRight && horizontalMovement < 0 || !isFacingRight && horizontalMovement > 0)
+        {
+        isFacingRight = !isFacingRight;
+        Vector3 ls = transform.localScale;
+        ls.x *= -1f;
+        transform.localScale = ls;
         }
     }
 
